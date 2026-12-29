@@ -1,0 +1,2121 @@
+// Written by the Forge: do not edit. One unit is a centimetre in the hand; the palm is 0, 0, 0.
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_1.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_1.md3"
+	SurfaceSkin 2 0 "glow_1.png"
+	SurfaceSkin 2 1 "glow_1.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH00 A 0 0
+	FrameIndex PH00 A 1 0
+	FrameIndex PH00 A 2 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_2.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_2.md3"
+	SurfaceSkin 2 0 "glow_2.png"
+	SurfaceSkin 2 1 "glow_2.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH00 B 0 0
+	FrameIndex PH00 B 1 0
+	FrameIndex PH00 B 2 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_3.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_3.md3"
+	SurfaceSkin 2 0 "glow_3.png"
+	SurfaceSkin 2 1 "glow_3.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH00 C 0 0
+	FrameIndex PH00 C 1 0
+	FrameIndex PH00 C 2 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_4.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_4.md3"
+	SurfaceSkin 2 0 "glow_4.png"
+	SurfaceSkin 2 1 "glow_4.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH00 D 0 0
+	FrameIndex PH00 D 1 0
+	FrameIndex PH00 D 2 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_5.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_5.md3"
+	SurfaceSkin 2 0 "glow_5.png"
+	SurfaceSkin 2 1 "glow_5.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH00 E 0 0
+	FrameIndex PH00 E 1 0
+	FrameIndex PH00 E 2 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_6.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_6.md3"
+	SurfaceSkin 2 0 "glow_6.png"
+	SurfaceSkin 2 1 "glow_6.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH00 F 0 0
+	FrameIndex PH00 F 1 0
+	FrameIndex PH00 F 2 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_7.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_7.md3"
+	SurfaceSkin 2 0 "glow_7.png"
+	SurfaceSkin 2 1 "glow_7.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH00 G 0 0
+	FrameIndex PH00 G 1 0
+	FrameIndex PH00 G 2 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_1.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_1.md3"
+	SurfaceSkin 2 0 "glow_1.png"
+	SurfaceSkin 2 1 "glow_1.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "twin.md3"
+	SurfaceSkin 3 0 "extras.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH01 A 0 0
+	FrameIndex PH01 A 1 0
+	FrameIndex PH01 A 2 0
+	FrameIndex PH01 A 3 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_2.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_2.md3"
+	SurfaceSkin 2 0 "glow_2.png"
+	SurfaceSkin 2 1 "glow_2.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "twin.md3"
+	SurfaceSkin 3 0 "extras.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH01 B 0 0
+	FrameIndex PH01 B 1 0
+	FrameIndex PH01 B 2 0
+	FrameIndex PH01 B 3 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_3.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_3.md3"
+	SurfaceSkin 2 0 "glow_3.png"
+	SurfaceSkin 2 1 "glow_3.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "twin.md3"
+	SurfaceSkin 3 0 "extras.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH01 C 0 0
+	FrameIndex PH01 C 1 0
+	FrameIndex PH01 C 2 0
+	FrameIndex PH01 C 3 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_4.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_4.md3"
+	SurfaceSkin 2 0 "glow_4.png"
+	SurfaceSkin 2 1 "glow_4.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "twin.md3"
+	SurfaceSkin 3 0 "extras.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH01 D 0 0
+	FrameIndex PH01 D 1 0
+	FrameIndex PH01 D 2 0
+	FrameIndex PH01 D 3 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_5.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_5.md3"
+	SurfaceSkin 2 0 "glow_5.png"
+	SurfaceSkin 2 1 "glow_5.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "twin.md3"
+	SurfaceSkin 3 0 "extras.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH01 E 0 0
+	FrameIndex PH01 E 1 0
+	FrameIndex PH01 E 2 0
+	FrameIndex PH01 E 3 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_6.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_6.md3"
+	SurfaceSkin 2 0 "glow_6.png"
+	SurfaceSkin 2 1 "glow_6.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "twin.md3"
+	SurfaceSkin 3 0 "extras.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH01 F 0 0
+	FrameIndex PH01 F 1 0
+	FrameIndex PH01 F 2 0
+	FrameIndex PH01 F 3 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_7.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_7.md3"
+	SurfaceSkin 2 0 "glow_7.png"
+	SurfaceSkin 2 1 "glow_7.png"
+	Model 3 "twin.md3"
+	SurfaceSkin 3 0 "extras.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH01 G 0 0
+	FrameIndex PH01 G 1 0
+	FrameIndex PH01 G 2 0
+	FrameIndex PH01 G 3 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_1.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_1.md3"
+	SurfaceSkin 2 0 "glow_1.png"
+	SurfaceSkin 2 1 "glow_1.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "lamp.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH02 A 0 0
+	FrameIndex PH02 A 1 0
+	FrameIndex PH02 A 2 0
+	FrameIndex PH02 A 3 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_2.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_2.md3"
+	SurfaceSkin 2 0 "glow_2.png"
+	SurfaceSkin 2 1 "glow_2.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "lamp.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH02 B 0 0
+	FrameIndex PH02 B 1 0
+	FrameIndex PH02 B 2 0
+	FrameIndex PH02 B 3 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_3.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_3.md3"
+	SurfaceSkin 2 0 "glow_3.png"
+	SurfaceSkin 2 1 "glow_3.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "lamp.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH02 C 0 0
+	FrameIndex PH02 C 1 0
+	FrameIndex PH02 C 2 0
+	FrameIndex PH02 C 3 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_4.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_4.md3"
+	SurfaceSkin 2 0 "glow_4.png"
+	SurfaceSkin 2 1 "glow_4.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "lamp.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH02 D 0 0
+	FrameIndex PH02 D 1 0
+	FrameIndex PH02 D 2 0
+	FrameIndex PH02 D 3 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_5.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_5.md3"
+	SurfaceSkin 2 0 "glow_5.png"
+	SurfaceSkin 2 1 "glow_5.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "lamp.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH02 E 0 0
+	FrameIndex PH02 E 1 0
+	FrameIndex PH02 E 2 0
+	FrameIndex PH02 E 3 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_6.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_6.md3"
+	SurfaceSkin 2 0 "glow_6.png"
+	SurfaceSkin 2 1 "glow_6.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "lamp.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH02 F 0 0
+	FrameIndex PH02 F 1 0
+	FrameIndex PH02 F 2 0
+	FrameIndex PH02 F 3 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_7.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_7.md3"
+	SurfaceSkin 2 0 "glow_7.png"
+	SurfaceSkin 2 1 "glow_7.png"
+	Model 3 "lamp.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH02 G 0 0
+	FrameIndex PH02 G 1 0
+	FrameIndex PH02 G 2 0
+	FrameIndex PH02 G 3 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_1.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_1.md3"
+	SurfaceSkin 2 0 "glow_1.png"
+	SurfaceSkin 2 1 "glow_1.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "twin.md3"
+	SurfaceSkin 3 0 "extras.png"
+	Model 4 "lamp.md3"
+	SurfaceSkin 4 0 "extras.png"
+	SurfaceSkin 4 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH03 A 0 0
+	FrameIndex PH03 A 1 0
+	FrameIndex PH03 A 2 0
+	FrameIndex PH03 A 3 0
+	FrameIndex PH03 A 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_2.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_2.md3"
+	SurfaceSkin 2 0 "glow_2.png"
+	SurfaceSkin 2 1 "glow_2.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "twin.md3"
+	SurfaceSkin 3 0 "extras.png"
+	Model 4 "lamp.md3"
+	SurfaceSkin 4 0 "extras.png"
+	SurfaceSkin 4 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH03 B 0 0
+	FrameIndex PH03 B 1 0
+	FrameIndex PH03 B 2 0
+	FrameIndex PH03 B 3 0
+	FrameIndex PH03 B 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_3.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_3.md3"
+	SurfaceSkin 2 0 "glow_3.png"
+	SurfaceSkin 2 1 "glow_3.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "twin.md3"
+	SurfaceSkin 3 0 "extras.png"
+	Model 4 "lamp.md3"
+	SurfaceSkin 4 0 "extras.png"
+	SurfaceSkin 4 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH03 C 0 0
+	FrameIndex PH03 C 1 0
+	FrameIndex PH03 C 2 0
+	FrameIndex PH03 C 3 0
+	FrameIndex PH03 C 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_4.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_4.md3"
+	SurfaceSkin 2 0 "glow_4.png"
+	SurfaceSkin 2 1 "glow_4.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "twin.md3"
+	SurfaceSkin 3 0 "extras.png"
+	Model 4 "lamp.md3"
+	SurfaceSkin 4 0 "extras.png"
+	SurfaceSkin 4 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH03 D 0 0
+	FrameIndex PH03 D 1 0
+	FrameIndex PH03 D 2 0
+	FrameIndex PH03 D 3 0
+	FrameIndex PH03 D 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_5.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_5.md3"
+	SurfaceSkin 2 0 "glow_5.png"
+	SurfaceSkin 2 1 "glow_5.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "twin.md3"
+	SurfaceSkin 3 0 "extras.png"
+	Model 4 "lamp.md3"
+	SurfaceSkin 4 0 "extras.png"
+	SurfaceSkin 4 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH03 E 0 0
+	FrameIndex PH03 E 1 0
+	FrameIndex PH03 E 2 0
+	FrameIndex PH03 E 3 0
+	FrameIndex PH03 E 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_6.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_6.md3"
+	SurfaceSkin 2 0 "glow_6.png"
+	SurfaceSkin 2 1 "glow_6.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "twin.md3"
+	SurfaceSkin 3 0 "extras.png"
+	Model 4 "lamp.md3"
+	SurfaceSkin 4 0 "extras.png"
+	SurfaceSkin 4 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH03 F 0 0
+	FrameIndex PH03 F 1 0
+	FrameIndex PH03 F 2 0
+	FrameIndex PH03 F 3 0
+	FrameIndex PH03 F 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_7.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_7.md3"
+	SurfaceSkin 2 0 "glow_7.png"
+	SurfaceSkin 2 1 "glow_7.png"
+	Model 3 "twin.md3"
+	SurfaceSkin 3 0 "extras.png"
+	Model 4 "lamp.md3"
+	SurfaceSkin 4 0 "extras.png"
+	SurfaceSkin 4 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH03 G 0 0
+	FrameIndex PH03 G 1 0
+	FrameIndex PH03 G 2 0
+	FrameIndex PH03 G 3 0
+	FrameIndex PH03 G 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_1.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_1.md3"
+	SurfaceSkin 2 0 "glow_1.png"
+	SurfaceSkin 2 1 "glow_1.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "focus_1.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_1.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH10 A 0 0
+	FrameIndex PH10 A 1 0
+	FrameIndex PH10 A 2 0
+	FrameIndex PH10 A 3 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_2.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_2.md3"
+	SurfaceSkin 2 0 "glow_2.png"
+	SurfaceSkin 2 1 "glow_2.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "focus_2.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_2.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH10 B 0 0
+	FrameIndex PH10 B 1 0
+	FrameIndex PH10 B 2 0
+	FrameIndex PH10 B 3 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_3.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_3.md3"
+	SurfaceSkin 2 0 "glow_3.png"
+	SurfaceSkin 2 1 "glow_3.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "focus_3.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_3.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH10 C 0 0
+	FrameIndex PH10 C 1 0
+	FrameIndex PH10 C 2 0
+	FrameIndex PH10 C 3 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_4.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_4.md3"
+	SurfaceSkin 2 0 "glow_4.png"
+	SurfaceSkin 2 1 "glow_4.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "focus_4.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_4.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH10 D 0 0
+	FrameIndex PH10 D 1 0
+	FrameIndex PH10 D 2 0
+	FrameIndex PH10 D 3 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_5.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_5.md3"
+	SurfaceSkin 2 0 "glow_5.png"
+	SurfaceSkin 2 1 "glow_5.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "focus_5.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_5.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH10 E 0 0
+	FrameIndex PH10 E 1 0
+	FrameIndex PH10 E 2 0
+	FrameIndex PH10 E 3 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_6.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_6.md3"
+	SurfaceSkin 2 0 "glow_6.png"
+	SurfaceSkin 2 1 "glow_6.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "focus_6.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_6.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH10 F 0 0
+	FrameIndex PH10 F 1 0
+	FrameIndex PH10 F 2 0
+	FrameIndex PH10 F 3 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_7.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_7.md3"
+	SurfaceSkin 2 0 "glow_7.png"
+	SurfaceSkin 2 1 "glow_7.png"
+	Model 3 "focus_7.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_7.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH10 G 0 0
+	FrameIndex PH10 G 1 0
+	FrameIndex PH10 G 2 0
+	FrameIndex PH10 G 3 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_1.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_1.md3"
+	SurfaceSkin 2 0 "glow_1.png"
+	SurfaceSkin 2 1 "glow_1.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "focus_1.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_1.png"
+	Model 4 "twin.md3"
+	SurfaceSkin 4 0 "extras.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH11 A 0 0
+	FrameIndex PH11 A 1 0
+	FrameIndex PH11 A 2 0
+	FrameIndex PH11 A 3 0
+	FrameIndex PH11 A 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_2.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_2.md3"
+	SurfaceSkin 2 0 "glow_2.png"
+	SurfaceSkin 2 1 "glow_2.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "focus_2.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_2.png"
+	Model 4 "twin.md3"
+	SurfaceSkin 4 0 "extras.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH11 B 0 0
+	FrameIndex PH11 B 1 0
+	FrameIndex PH11 B 2 0
+	FrameIndex PH11 B 3 0
+	FrameIndex PH11 B 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_3.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_3.md3"
+	SurfaceSkin 2 0 "glow_3.png"
+	SurfaceSkin 2 1 "glow_3.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "focus_3.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_3.png"
+	Model 4 "twin.md3"
+	SurfaceSkin 4 0 "extras.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH11 C 0 0
+	FrameIndex PH11 C 1 0
+	FrameIndex PH11 C 2 0
+	FrameIndex PH11 C 3 0
+	FrameIndex PH11 C 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_4.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_4.md3"
+	SurfaceSkin 2 0 "glow_4.png"
+	SurfaceSkin 2 1 "glow_4.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "focus_4.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_4.png"
+	Model 4 "twin.md3"
+	SurfaceSkin 4 0 "extras.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH11 D 0 0
+	FrameIndex PH11 D 1 0
+	FrameIndex PH11 D 2 0
+	FrameIndex PH11 D 3 0
+	FrameIndex PH11 D 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_5.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_5.md3"
+	SurfaceSkin 2 0 "glow_5.png"
+	SurfaceSkin 2 1 "glow_5.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "focus_5.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_5.png"
+	Model 4 "twin.md3"
+	SurfaceSkin 4 0 "extras.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH11 E 0 0
+	FrameIndex PH11 E 1 0
+	FrameIndex PH11 E 2 0
+	FrameIndex PH11 E 3 0
+	FrameIndex PH11 E 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_6.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_6.md3"
+	SurfaceSkin 2 0 "glow_6.png"
+	SurfaceSkin 2 1 "glow_6.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "focus_6.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_6.png"
+	Model 4 "twin.md3"
+	SurfaceSkin 4 0 "extras.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH11 F 0 0
+	FrameIndex PH11 F 1 0
+	FrameIndex PH11 F 2 0
+	FrameIndex PH11 F 3 0
+	FrameIndex PH11 F 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_7.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_7.md3"
+	SurfaceSkin 2 0 "glow_7.png"
+	SurfaceSkin 2 1 "glow_7.png"
+	Model 3 "focus_7.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_7.png"
+	Model 4 "twin.md3"
+	SurfaceSkin 4 0 "extras.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH11 G 0 0
+	FrameIndex PH11 G 1 0
+	FrameIndex PH11 G 2 0
+	FrameIndex PH11 G 3 0
+	FrameIndex PH11 G 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_1.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_1.md3"
+	SurfaceSkin 2 0 "glow_1.png"
+	SurfaceSkin 2 1 "glow_1.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "focus_1.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_1.png"
+	Model 4 "lamp.md3"
+	SurfaceSkin 4 0 "extras.png"
+	SurfaceSkin 4 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH12 A 0 0
+	FrameIndex PH12 A 1 0
+	FrameIndex PH12 A 2 0
+	FrameIndex PH12 A 3 0
+	FrameIndex PH12 A 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_2.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_2.md3"
+	SurfaceSkin 2 0 "glow_2.png"
+	SurfaceSkin 2 1 "glow_2.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "focus_2.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_2.png"
+	Model 4 "lamp.md3"
+	SurfaceSkin 4 0 "extras.png"
+	SurfaceSkin 4 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH12 B 0 0
+	FrameIndex PH12 B 1 0
+	FrameIndex PH12 B 2 0
+	FrameIndex PH12 B 3 0
+	FrameIndex PH12 B 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_3.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_3.md3"
+	SurfaceSkin 2 0 "glow_3.png"
+	SurfaceSkin 2 1 "glow_3.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "focus_3.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_3.png"
+	Model 4 "lamp.md3"
+	SurfaceSkin 4 0 "extras.png"
+	SurfaceSkin 4 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH12 C 0 0
+	FrameIndex PH12 C 1 0
+	FrameIndex PH12 C 2 0
+	FrameIndex PH12 C 3 0
+	FrameIndex PH12 C 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_4.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_4.md3"
+	SurfaceSkin 2 0 "glow_4.png"
+	SurfaceSkin 2 1 "glow_4.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "focus_4.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_4.png"
+	Model 4 "lamp.md3"
+	SurfaceSkin 4 0 "extras.png"
+	SurfaceSkin 4 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH12 D 0 0
+	FrameIndex PH12 D 1 0
+	FrameIndex PH12 D 2 0
+	FrameIndex PH12 D 3 0
+	FrameIndex PH12 D 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_5.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_5.md3"
+	SurfaceSkin 2 0 "glow_5.png"
+	SurfaceSkin 2 1 "glow_5.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "focus_5.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_5.png"
+	Model 4 "lamp.md3"
+	SurfaceSkin 4 0 "extras.png"
+	SurfaceSkin 4 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH12 E 0 0
+	FrameIndex PH12 E 1 0
+	FrameIndex PH12 E 2 0
+	FrameIndex PH12 E 3 0
+	FrameIndex PH12 E 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_6.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_6.md3"
+	SurfaceSkin 2 0 "glow_6.png"
+	SurfaceSkin 2 1 "glow_6.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "focus_6.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_6.png"
+	Model 4 "lamp.md3"
+	SurfaceSkin 4 0 "extras.png"
+	SurfaceSkin 4 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH12 F 0 0
+	FrameIndex PH12 F 1 0
+	FrameIndex PH12 F 2 0
+	FrameIndex PH12 F 3 0
+	FrameIndex PH12 F 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_7.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_7.md3"
+	SurfaceSkin 2 0 "glow_7.png"
+	SurfaceSkin 2 1 "glow_7.png"
+	Model 3 "focus_7.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_7.png"
+	Model 4 "lamp.md3"
+	SurfaceSkin 4 0 "extras.png"
+	SurfaceSkin 4 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH12 G 0 0
+	FrameIndex PH12 G 1 0
+	FrameIndex PH12 G 2 0
+	FrameIndex PH12 G 3 0
+	FrameIndex PH12 G 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_1.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_1.md3"
+	SurfaceSkin 2 0 "glow_1.png"
+	SurfaceSkin 2 1 "glow_1.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "focus_1.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_1.png"
+	Model 4 "twin.md3"
+	SurfaceSkin 4 0 "extras.png"
+	Model 5 "lamp.md3"
+	SurfaceSkin 5 0 "extras.png"
+	SurfaceSkin 5 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH13 A 0 0
+	FrameIndex PH13 A 1 0
+	FrameIndex PH13 A 2 0
+	FrameIndex PH13 A 3 0
+	FrameIndex PH13 A 4 0
+	FrameIndex PH13 A 5 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_2.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_2.md3"
+	SurfaceSkin 2 0 "glow_2.png"
+	SurfaceSkin 2 1 "glow_2.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "focus_2.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_2.png"
+	Model 4 "twin.md3"
+	SurfaceSkin 4 0 "extras.png"
+	Model 5 "lamp.md3"
+	SurfaceSkin 5 0 "extras.png"
+	SurfaceSkin 5 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH13 B 0 0
+	FrameIndex PH13 B 1 0
+	FrameIndex PH13 B 2 0
+	FrameIndex PH13 B 3 0
+	FrameIndex PH13 B 4 0
+	FrameIndex PH13 B 5 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_3.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_3.md3"
+	SurfaceSkin 2 0 "glow_3.png"
+	SurfaceSkin 2 1 "glow_3.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "focus_3.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_3.png"
+	Model 4 "twin.md3"
+	SurfaceSkin 4 0 "extras.png"
+	Model 5 "lamp.md3"
+	SurfaceSkin 5 0 "extras.png"
+	SurfaceSkin 5 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH13 C 0 0
+	FrameIndex PH13 C 1 0
+	FrameIndex PH13 C 2 0
+	FrameIndex PH13 C 3 0
+	FrameIndex PH13 C 4 0
+	FrameIndex PH13 C 5 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_4.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_4.md3"
+	SurfaceSkin 2 0 "glow_4.png"
+	SurfaceSkin 2 1 "glow_4.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "focus_4.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_4.png"
+	Model 4 "twin.md3"
+	SurfaceSkin 4 0 "extras.png"
+	Model 5 "lamp.md3"
+	SurfaceSkin 5 0 "extras.png"
+	SurfaceSkin 5 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH13 D 0 0
+	FrameIndex PH13 D 1 0
+	FrameIndex PH13 D 2 0
+	FrameIndex PH13 D 3 0
+	FrameIndex PH13 D 4 0
+	FrameIndex PH13 D 5 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_5.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_5.md3"
+	SurfaceSkin 2 0 "glow_5.png"
+	SurfaceSkin 2 1 "glow_5.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "focus_5.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_5.png"
+	Model 4 "twin.md3"
+	SurfaceSkin 4 0 "extras.png"
+	Model 5 "lamp.md3"
+	SurfaceSkin 5 0 "extras.png"
+	SurfaceSkin 5 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH13 E 0 0
+	FrameIndex PH13 E 1 0
+	FrameIndex PH13 E 2 0
+	FrameIndex PH13 E 3 0
+	FrameIndex PH13 E 4 0
+	FrameIndex PH13 E 5 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_6.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_6.md3"
+	SurfaceSkin 2 0 "glow_6.png"
+	SurfaceSkin 2 1 "glow_6.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "focus_6.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_6.png"
+	Model 4 "twin.md3"
+	SurfaceSkin 4 0 "extras.png"
+	Model 5 "lamp.md3"
+	SurfaceSkin 5 0 "extras.png"
+	SurfaceSkin 5 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH13 F 0 0
+	FrameIndex PH13 F 1 0
+	FrameIndex PH13 F 2 0
+	FrameIndex PH13 F 3 0
+	FrameIndex PH13 F 4 0
+	FrameIndex PH13 F 5 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_7.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_7.md3"
+	SurfaceSkin 2 0 "glow_7.png"
+	SurfaceSkin 2 1 "glow_7.png"
+	Model 3 "focus_7.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_7.png"
+	Model 4 "twin.md3"
+	SurfaceSkin 4 0 "extras.png"
+	Model 5 "lamp.md3"
+	SurfaceSkin 5 0 "extras.png"
+	SurfaceSkin 5 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH13 G 0 0
+	FrameIndex PH13 G 1 0
+	FrameIndex PH13 G 2 0
+	FrameIndex PH13 G 3 0
+	FrameIndex PH13 G 4 0
+	FrameIndex PH13 G 5 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_1.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_1.md3"
+	SurfaceSkin 2 0 "glow_1.png"
+	SurfaceSkin 2 1 "glow_1.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "prism_1.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_1.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH20 A 0 0
+	FrameIndex PH20 A 1 0
+	FrameIndex PH20 A 2 0
+	FrameIndex PH20 A 3 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_2.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_2.md3"
+	SurfaceSkin 2 0 "glow_2.png"
+	SurfaceSkin 2 1 "glow_2.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "prism_2.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_2.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH20 B 0 0
+	FrameIndex PH20 B 1 0
+	FrameIndex PH20 B 2 0
+	FrameIndex PH20 B 3 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_3.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_3.md3"
+	SurfaceSkin 2 0 "glow_3.png"
+	SurfaceSkin 2 1 "glow_3.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "prism_3.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_3.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH20 C 0 0
+	FrameIndex PH20 C 1 0
+	FrameIndex PH20 C 2 0
+	FrameIndex PH20 C 3 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_4.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_4.md3"
+	SurfaceSkin 2 0 "glow_4.png"
+	SurfaceSkin 2 1 "glow_4.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "prism_4.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_4.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH20 D 0 0
+	FrameIndex PH20 D 1 0
+	FrameIndex PH20 D 2 0
+	FrameIndex PH20 D 3 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_5.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_5.md3"
+	SurfaceSkin 2 0 "glow_5.png"
+	SurfaceSkin 2 1 "glow_5.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "prism_5.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_5.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH20 E 0 0
+	FrameIndex PH20 E 1 0
+	FrameIndex PH20 E 2 0
+	FrameIndex PH20 E 3 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_6.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_6.md3"
+	SurfaceSkin 2 0 "glow_6.png"
+	SurfaceSkin 2 1 "glow_6.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "prism_6.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_6.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH20 F 0 0
+	FrameIndex PH20 F 1 0
+	FrameIndex PH20 F 2 0
+	FrameIndex PH20 F 3 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_7.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_7.md3"
+	SurfaceSkin 2 0 "glow_7.png"
+	SurfaceSkin 2 1 "glow_7.png"
+	Model 3 "prism_7.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_7.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH20 G 0 0
+	FrameIndex PH20 G 1 0
+	FrameIndex PH20 G 2 0
+	FrameIndex PH20 G 3 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_1.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_1.md3"
+	SurfaceSkin 2 0 "glow_1.png"
+	SurfaceSkin 2 1 "glow_1.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "prism_1.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_1.png"
+	Model 4 "twin.md3"
+	SurfaceSkin 4 0 "extras.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH21 A 0 0
+	FrameIndex PH21 A 1 0
+	FrameIndex PH21 A 2 0
+	FrameIndex PH21 A 3 0
+	FrameIndex PH21 A 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_2.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_2.md3"
+	SurfaceSkin 2 0 "glow_2.png"
+	SurfaceSkin 2 1 "glow_2.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "prism_2.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_2.png"
+	Model 4 "twin.md3"
+	SurfaceSkin 4 0 "extras.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH21 B 0 0
+	FrameIndex PH21 B 1 0
+	FrameIndex PH21 B 2 0
+	FrameIndex PH21 B 3 0
+	FrameIndex PH21 B 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_3.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_3.md3"
+	SurfaceSkin 2 0 "glow_3.png"
+	SurfaceSkin 2 1 "glow_3.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "prism_3.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_3.png"
+	Model 4 "twin.md3"
+	SurfaceSkin 4 0 "extras.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH21 C 0 0
+	FrameIndex PH21 C 1 0
+	FrameIndex PH21 C 2 0
+	FrameIndex PH21 C 3 0
+	FrameIndex PH21 C 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_4.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_4.md3"
+	SurfaceSkin 2 0 "glow_4.png"
+	SurfaceSkin 2 1 "glow_4.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "prism_4.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_4.png"
+	Model 4 "twin.md3"
+	SurfaceSkin 4 0 "extras.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH21 D 0 0
+	FrameIndex PH21 D 1 0
+	FrameIndex PH21 D 2 0
+	FrameIndex PH21 D 3 0
+	FrameIndex PH21 D 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_5.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_5.md3"
+	SurfaceSkin 2 0 "glow_5.png"
+	SurfaceSkin 2 1 "glow_5.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "prism_5.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_5.png"
+	Model 4 "twin.md3"
+	SurfaceSkin 4 0 "extras.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH21 E 0 0
+	FrameIndex PH21 E 1 0
+	FrameIndex PH21 E 2 0
+	FrameIndex PH21 E 3 0
+	FrameIndex PH21 E 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_6.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_6.md3"
+	SurfaceSkin 2 0 "glow_6.png"
+	SurfaceSkin 2 1 "glow_6.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "prism_6.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_6.png"
+	Model 4 "twin.md3"
+	SurfaceSkin 4 0 "extras.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH21 F 0 0
+	FrameIndex PH21 F 1 0
+	FrameIndex PH21 F 2 0
+	FrameIndex PH21 F 3 0
+	FrameIndex PH21 F 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_7.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_7.md3"
+	SurfaceSkin 2 0 "glow_7.png"
+	SurfaceSkin 2 1 "glow_7.png"
+	Model 3 "prism_7.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_7.png"
+	Model 4 "twin.md3"
+	SurfaceSkin 4 0 "extras.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH21 G 0 0
+	FrameIndex PH21 G 1 0
+	FrameIndex PH21 G 2 0
+	FrameIndex PH21 G 3 0
+	FrameIndex PH21 G 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_1.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_1.md3"
+	SurfaceSkin 2 0 "glow_1.png"
+	SurfaceSkin 2 1 "glow_1.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "prism_1.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_1.png"
+	Model 4 "lamp.md3"
+	SurfaceSkin 4 0 "extras.png"
+	SurfaceSkin 4 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH22 A 0 0
+	FrameIndex PH22 A 1 0
+	FrameIndex PH22 A 2 0
+	FrameIndex PH22 A 3 0
+	FrameIndex PH22 A 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_2.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_2.md3"
+	SurfaceSkin 2 0 "glow_2.png"
+	SurfaceSkin 2 1 "glow_2.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "prism_2.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_2.png"
+	Model 4 "lamp.md3"
+	SurfaceSkin 4 0 "extras.png"
+	SurfaceSkin 4 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH22 B 0 0
+	FrameIndex PH22 B 1 0
+	FrameIndex PH22 B 2 0
+	FrameIndex PH22 B 3 0
+	FrameIndex PH22 B 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_3.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_3.md3"
+	SurfaceSkin 2 0 "glow_3.png"
+	SurfaceSkin 2 1 "glow_3.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "prism_3.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_3.png"
+	Model 4 "lamp.md3"
+	SurfaceSkin 4 0 "extras.png"
+	SurfaceSkin 4 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH22 C 0 0
+	FrameIndex PH22 C 1 0
+	FrameIndex PH22 C 2 0
+	FrameIndex PH22 C 3 0
+	FrameIndex PH22 C 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_4.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_4.md3"
+	SurfaceSkin 2 0 "glow_4.png"
+	SurfaceSkin 2 1 "glow_4.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "prism_4.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_4.png"
+	Model 4 "lamp.md3"
+	SurfaceSkin 4 0 "extras.png"
+	SurfaceSkin 4 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH22 D 0 0
+	FrameIndex PH22 D 1 0
+	FrameIndex PH22 D 2 0
+	FrameIndex PH22 D 3 0
+	FrameIndex PH22 D 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_5.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_5.md3"
+	SurfaceSkin 2 0 "glow_5.png"
+	SurfaceSkin 2 1 "glow_5.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "prism_5.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_5.png"
+	Model 4 "lamp.md3"
+	SurfaceSkin 4 0 "extras.png"
+	SurfaceSkin 4 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH22 E 0 0
+	FrameIndex PH22 E 1 0
+	FrameIndex PH22 E 2 0
+	FrameIndex PH22 E 3 0
+	FrameIndex PH22 E 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_6.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_6.md3"
+	SurfaceSkin 2 0 "glow_6.png"
+	SurfaceSkin 2 1 "glow_6.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "prism_6.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_6.png"
+	Model 4 "lamp.md3"
+	SurfaceSkin 4 0 "extras.png"
+	SurfaceSkin 4 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH22 F 0 0
+	FrameIndex PH22 F 1 0
+	FrameIndex PH22 F 2 0
+	FrameIndex PH22 F 3 0
+	FrameIndex PH22 F 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_7.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_7.md3"
+	SurfaceSkin 2 0 "glow_7.png"
+	SurfaceSkin 2 1 "glow_7.png"
+	Model 3 "prism_7.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_7.png"
+	Model 4 "lamp.md3"
+	SurfaceSkin 4 0 "extras.png"
+	SurfaceSkin 4 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH22 G 0 0
+	FrameIndex PH22 G 1 0
+	FrameIndex PH22 G 2 0
+	FrameIndex PH22 G 3 0
+	FrameIndex PH22 G 4 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_1.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_1.md3"
+	SurfaceSkin 2 0 "glow_1.png"
+	SurfaceSkin 2 1 "glow_1.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "prism_1.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_1.png"
+	Model 4 "twin.md3"
+	SurfaceSkin 4 0 "extras.png"
+	Model 5 "lamp.md3"
+	SurfaceSkin 5 0 "extras.png"
+	SurfaceSkin 5 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH23 A 0 0
+	FrameIndex PH23 A 1 0
+	FrameIndex PH23 A 2 0
+	FrameIndex PH23 A 3 0
+	FrameIndex PH23 A 4 0
+	FrameIndex PH23 A 5 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_2.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_2.md3"
+	SurfaceSkin 2 0 "glow_2.png"
+	SurfaceSkin 2 1 "glow_2.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "prism_2.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_2.png"
+	Model 4 "twin.md3"
+	SurfaceSkin 4 0 "extras.png"
+	Model 5 "lamp.md3"
+	SurfaceSkin 5 0 "extras.png"
+	SurfaceSkin 5 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH23 B 0 0
+	FrameIndex PH23 B 1 0
+	FrameIndex PH23 B 2 0
+	FrameIndex PH23 B 3 0
+	FrameIndex PH23 B 4 0
+	FrameIndex PH23 B 5 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_3.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_3.md3"
+	SurfaceSkin 2 0 "glow_3.png"
+	SurfaceSkin 2 1 "glow_3.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "prism_3.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_3.png"
+	Model 4 "twin.md3"
+	SurfaceSkin 4 0 "extras.png"
+	Model 5 "lamp.md3"
+	SurfaceSkin 5 0 "extras.png"
+	SurfaceSkin 5 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH23 C 0 0
+	FrameIndex PH23 C 1 0
+	FrameIndex PH23 C 2 0
+	FrameIndex PH23 C 3 0
+	FrameIndex PH23 C 4 0
+	FrameIndex PH23 C 5 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_4.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_4.md3"
+	SurfaceSkin 2 0 "glow_4.png"
+	SurfaceSkin 2 1 "glow_4.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "prism_4.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_4.png"
+	Model 4 "twin.md3"
+	SurfaceSkin 4 0 "extras.png"
+	Model 5 "lamp.md3"
+	SurfaceSkin 5 0 "extras.png"
+	SurfaceSkin 5 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH23 D 0 0
+	FrameIndex PH23 D 1 0
+	FrameIndex PH23 D 2 0
+	FrameIndex PH23 D 3 0
+	FrameIndex PH23 D 4 0
+	FrameIndex PH23 D 5 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_5.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_5.md3"
+	SurfaceSkin 2 0 "glow_5.png"
+	SurfaceSkin 2 1 "glow_5.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "prism_5.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_5.png"
+	Model 4 "twin.md3"
+	SurfaceSkin 4 0 "extras.png"
+	Model 5 "lamp.md3"
+	SurfaceSkin 5 0 "extras.png"
+	SurfaceSkin 5 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH23 E 0 0
+	FrameIndex PH23 E 1 0
+	FrameIndex PH23 E 2 0
+	FrameIndex PH23 E 3 0
+	FrameIndex PH23 E 4 0
+	FrameIndex PH23 E 5 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_6.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_6.md3"
+	SurfaceSkin 2 0 "glow_6.png"
+	SurfaceSkin 2 1 "glow_6.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Model 3 "prism_6.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_6.png"
+	Model 4 "twin.md3"
+	SurfaceSkin 4 0 "extras.png"
+	Model 5 "lamp.md3"
+	SurfaceSkin 5 0 "extras.png"
+	SurfaceSkin 5 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH23 F 0 0
+	FrameIndex PH23 F 1 0
+	FrameIndex PH23 F 2 0
+	FrameIndex PH23 F 3 0
+	FrameIndex PH23 F 4 0
+	FrameIndex PH23 F 5 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_7.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_7.md3"
+	SurfaceSkin 2 0 "glow_7.png"
+	SurfaceSkin 2 1 "glow_7.png"
+	Model 3 "prism_7.md3"
+	SurfaceSkin 3 0 "extras.png"
+	SurfaceSkin 3 1 "glow_7.png"
+	Model 4 "twin.md3"
+	SurfaceSkin 4 0 "extras.png"
+	Model 5 "lamp.md3"
+	SurfaceSkin 5 0 "extras.png"
+	SurfaceSkin 5 1 "glow_white.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -28.8 -9.3
+	FrameIndex PH23 G 0 0
+	FrameIndex PH23 G 1 0
+	FrameIndex PH23 G 2 0
+	FrameIndex PH23 G 3 0
+	FrameIndex PH23 G 4 0
+	FrameIndex PH23 G 5 0
+}
+
+Model RSPhasor
+{
+	Path "models/phasor"
+	Model 0 "body.md3"
+	SurfaceSkin 0 0 "body.png"
+	Model 1 "stage_1.md3"
+	SurfaceSkin 1 0 "stages.png"
+	SurfaceSkin 1 1 "heads.png"
+	Model 2 "light_1.md3"
+	SurfaceSkin 2 0 "glow_1.png"
+	SurfaceSkin 2 1 "glow_1.png"
+	SurfaceSkin 2 2 "glow_off.png"
+	Scale -0.60 0.60 0.60
+	Offset -8 0 6
+	FrameIndex PHSP A 0 0
+	FrameIndex PHSP A 1 0
+	FrameIndex PHSP A 2 0
+}

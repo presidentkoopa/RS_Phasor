@@ -1,0 +1,5 @@
+// the host's, and the same for everybody
+server bool phasor_start = true;
+server bool phasor_twincell = true;
+// each player's own: only a light
+user bool phasor_lamp = true;

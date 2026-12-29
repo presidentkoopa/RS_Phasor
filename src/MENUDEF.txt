@@ -1,0 +1,6 @@
+AddOptionMenu "OptionsMenu"
+{
+	Option "Start With a Phasor", phasor_start, YesNo
+	Option "Phasor: Twin Cell (burns half the cells)", phasor_twincell, OnOff
+	Option "Phasor: Lamp", phasor_lamp, OnOff
+}

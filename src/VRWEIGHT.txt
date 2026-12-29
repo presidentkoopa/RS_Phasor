@@ -1,0 +1,2 @@
+// class, kg, balance cm, length cm: it follows the hand exactly, as the VR sets' guns do
+RSPhasor 0 0 100

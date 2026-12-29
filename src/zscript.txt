@@ -1,0 +1,394 @@
+version "4.12"
+
+// RS PHASOR, for RS_Engine: a beam that stays on while the trigger is held. Its colour is its strength, red the weakest and violet the
+// strongest, and every other Phasor picked up makes it one step stronger. After the idea of Unreal4Ever's; nothing of that mod is in here.
+//
+// The beam is drawn by the pack with a shader of its own (shaders/phasor_beam.fp), in two parts. Its solid middle is a layer of the gun (a long box, models/beam),
+// so it goes with the hand at the headset's own speed. A gun's layer hides whatever is drawn after it, monsters too, so the soft glow is a thing in the world
+// (RSPhasorGlow), drawn after them, and follows the hand from tic to tic. The room's light is the engine light's (LightField). The damage is an ordinary LineAttack in the game's own tics: every machine in a netgame works
+// out the same, whatever it draws.
+//
+// The gun is the forge's. Every strength has a shape of its own: a found Phasor puts its lens ring on the front.
+// Alt fire changes what stands in its mouth: nothing, the Focus Lens, or the Prism.
+
+class RSPhasor : Weapon
+{
+	const STEPS = 7;
+	const REACH = 4095.;
+	const SPREAD = 9.;			// degrees between the prism's beams
+	const EVERY = 3;			// tics from one bite of the beam to the next
+
+	int Step;					// 1 to STEPS
+	int Held;					// tics the beam has been on
+	int LastOn;					// the tic it was last on
+	Actor Hummer;				// who is heard humming
+	int Front;					// what stands in its mouth
+	enum EFront { OPEN, FOCUS, PRISM, FRONTS };
+
+	Default
+	{
+		Weapon.SlotNumber 6;
+		Weapon.SelectionOrder 95;
+		Weapon.AmmoUse 1;
+		Weapon.AmmoGive 40;
+		Weapon.AmmoType "Cell";
+		Inventory.PickupMessage "You got the Phasor!";
+		Tag "Phasor";
+		Obituary "%o was burned through by %k's Phasor.";
+		+WEAPON.NOAUTOAIM
+	}
+
+	States
+	{
+	Ready:
+		PH00 A 1 { A_Dress(); A_WeaponReady(); }
+		Loop;
+	Deselect:
+		PH00 A 1 { A_Dress(); A_Lower(); }
+		Loop;
+	Select:
+		PH00 A 1 { A_Dress(); A_Raise(); }
+		Loop;
+	Fire:
+		PH00 A 1 { A_Dress(); A_PhasorOn(); }
+	Hold:
+		PH00 A 1 { A_Dress(); A_PhasorBurn(); }
+		PH00 A 0 { A_Dress(); A_ReFire("Hold"); }
+		PH00 A 1 { A_Dress(); A_PhasorOff(); }
+		PH00 AAAA 1 { A_Dress(); }
+		Goto Ready;
+	AltFire:
+		PH00 A 1 { A_ChangeFront(); A_Dress(); }
+		PH00 AAAAAAAAAAA 1 { A_Dress(); }
+		Goto Ready;
+	// every shape it can have, named once so that the game knows them (MODELDEF: PH, front piece, side pieces; the frame is the strength)
+	Shapes:
+		PH00 A 0; PH01 A 0; PH02 A 0; PH03 A 0; PH10 A 0; PH11 A 0; PH12 A 0; PH13 A 0; PH20 A 0; PH21 A 0; PH22 A 0; PH23 A 0;
+		PHHN AB 0; PHB0 A 0; PHB1 A 0; PHB2 A 0; PHB3 A 0; PHB4 A 0;
+		Stop;
+	HandLayer:
+		PHHN A 2;
+		Stop;
+	BeamLayer:					// two tics at most: told again every tic, and gone by itself
+		PHB0 A 2 Bright;
+		Stop;
+	Spawn:
+		PHSP A -1;
+		Stop;
+	}
+
+	override void BeginPlay() { Super.BeginPlay(); Step = 1; }
+
+	override bool HandlePickup(Inventory item)
+	{
+		let other = RSPhasor(item);
+		if (!other || Step >= STEPS) return Super.HandlePickup(item);
+		Super.HandlePickup(item);			// its cells
+		Step = min(STEPS, Step + max(1, other.Step));
+		item.bPickupGood = true;			// taken, cells or not
+		if (Owner) Owner.A_StartSound("phasor/on", CHAN_ITEM);
+		if (Owner && Owner.player == players[consoleplayer]) Console.Printf("Another lens ring on the Phasor: strength %d of %d", Step, STEPS);
+		return true;
+	}
+
+	bool Off() const { return Owner && Owner.player && Owner.player.OffhandWeapon == self; }
+	Name BeamOwner() const { return "RS_Phasor"; }
+	// two hands for every player
+	int BeamId() const { return Owner && Owner.player ? Owner.PlayerNumber() * 2 + Off() : 0; }
+	int HumChannel() const { return Off() ? 21 : 20; }
+
+	static Color Glow(int step)
+	{
+		static const int c[] = { 0xFF2010, 0xFF6A08, 0xFFC010, 0x30FF28, 0x18E0FF, 0x2860FF, 0xB020FF };
+		int v = c[clamp(step, 1, STEPS) - 1];
+		return Color(255, (v >> 16) & 255, (v >> 8) & 255, v & 255);
+	}
+
+	static bool Has(String what, PlayerInfo p) { let c = CVar.GetCVar(what, p); return c && c.GetBool(); }
+	bool Twin() const { return phasor_twincell; }
+
+	// its shape now. (A state puts its own sprite there first; the picture is this machine's only.)
+	action void A_Dress()
+	{
+		if (!player) return;
+		let layer = player.FindPSprite(OverlayID());
+		if (!layer) return;
+		static const Name shape[] = { 'PH00', 'PH01', 'PH02', 'PH03', 'PH10', 'PH11', 'PH12', 'PH13', 'PH20', 'PH21', 'PH22', 'PH23' };
+		int side = (invoker.Twin() ? 1 : 0) + (RSPhasor.Has("phasor_lamp", player) ? 2 : 0);
+		layer.Sprite = Actor.GetSpriteIndex(shape[invoker.Front * 4 + side]);
+		layer.Frame = clamp(invoker.Step, 1, STEPS) - 1;
+		// the avatar's hand on it, its finger on the trigger while it is pulled (VRHANDS)
+		int id = 59 + (invoker.Off() ? PSP_OFFHANDWEAPON : 0);
+		A_Overlay(id, "HandLayer", true);
+		let hand = player.FindPSprite(id);
+		if (!hand) return;
+		hand.Tics = 2;
+		hand.Frame = Level.maptime - invoker.LastOn < 2 && invoker.LastOn ? 1 : 0;
+	}
+
+	action void A_ChangeFront()
+	{
+		if (!player) return;
+		invoker.Front = (invoker.Front + 1) % FRONTS;
+		A_StartSound("phasor/empty", CHAN_WEAPON);
+		static const String said[] = { "Phasor: open", "Phasor: Focus Lens", "Phasor: Prism" };
+		if (player == players[consoleplayer]) Console.MidPrint(smallfont, said[invoker.Front]);
+	}
+
+	action void A_PhasorOn()
+	{
+		if (!player) return;
+		invoker.Held = 0;
+		A_StartSound("phasor/on", CHAN_WEAPON);
+	}
+
+	action void A_PhasorOff()
+	{
+		if (player) A_StartSound("phasor/off", CHAN_WEAPON);
+		invoker.Quiet();
+	}
+
+	action void A_PhasorBurn()
+	{
+		if (!player || !invoker.Burn(self)) return;
+		static const Name look[] = { 'PHB0', 'PHB1', 'PHB2', 'PHB3', 'PHB4' };
+		for (int i = 0; i < (invoker.Front == PRISM ? 3 : 1); i++)
+		{
+			int id = 60 + i + (invoker.Off() ? PSP_OFFHANDWEAPON : 0);
+			A_Overlay(id, "BeamLayer", true);
+			let l = player.FindPSprite(id);
+			if (!l) continue;
+			A_OverlayFlags(id, PSPF_RENDERSTYLE | PSPF_FORCESTYLE | PSPF_ALPHA | PSPF_FORCEALPHA, true);
+			A_OverlayRenderStyle(id, STYLE_Add);
+			l.Sprite = Actor.GetSpriteIndex(look[invoker.Front + i]);
+			l.Frame = clamp(invoker.Step, 1, STEPS) - 1;
+			l.Tics = 2;
+			// the shader is told by its alpha how far it goes, and from where
+			l.Alpha = clamp(invoker.Far[i], 1, 4095) / 8192. + (player.mo.OverrideAttackPosDir ? 0 : 0.5);
+		}
+	}
+
+	double Far[3];				// how far each beam got this tic
+	RSPhasorGlow Soft[3];		// its glow
+
+	// false: it is out of cells
+	bool Burn(Actor who)
+	{
+		int ticsacell = (Front == FOCUS ? 3 : 4) * (Twin() ? 2 : 1);
+		if (Held % ticsacell == 0 && !DepleteAmmo(false, true))
+		{
+			who.A_StartSound("phasor/empty", CHAN_WEAPON);
+			return false;
+		}
+		bool off = Off();
+		if (Held % EVERY == 0)
+		{
+			// 9 at the first step and 36 at the seventh, twelve times a second. The lens: half as much again. The prism: three of nearly half
+			int damage = 9 + (Step - 1) * 9 / 2;
+			if (Front == FOCUS) damage = damage * 3 / 2;
+			if (Front == PRISM) damage = damage * 9 / 20;
+			for (int i = Front == PRISM ? -1 : 0; i <= (Front == PRISM ? 1 : 0); i++)
+				who.LineAttack(who.angle + i * SPREAD, REACH, who.pitch, damage, 'Phasor', "RSPhasorPuff", (off ? LAF_ISOFFHAND : 0) | (Held % 12 ? LAF_NOIMPACTDECAL : 0));
+		}
+		// how far each gets, where the shot goes; and its light on the room
+		let mo = who.player.mo;
+		double up = who.height * 0.5 + mo.AttackZOffset * who.player.crouchfactor;
+		Color glow = Glow(Step);
+		double strong = double(Step - 1) / (STEPS - 1), bright = (0.8 + 0.5 * strong) * (Front == FOCUS ? 1.5 : Front == PRISM ? 0.8 : 1), lit = 140 + 80 * strong;
+		bool tracked = mo.OverrideAttackPosDir;
+		Vector3 from = tracked ? (off ? mo.OffhandPos : mo.AttackPos) : (mo.pos.xy, who.player.viewz);
+		for (int i = 0; i < (Front == PRISM ? 3 : 1); i++)
+		{
+			double turn = (i == 2 ? -1 : i) * SPREAD;
+			FLineTraceData hit;
+			who.LineTrace(who.angle + turn, REACH, who.pitch, TRF_USEWEAPON | TRF_NOSKY | (off ? TRF_ISOFFHAND : 0), up, data: hit);
+			Far[i] = hit.HitType == FLineTraceData.TRACE_HitNone ? REACH : max(hit.Distance, 1);
+			Vector3 way = !tracked ? (cos(who.pitch) * cos(who.angle + turn), cos(who.pitch) * sin(who.angle + turn), -sin(who.pitch))
+				: HandWay(mo, off, who.angle + turn, who.pitch);
+			int id = BeamId() * 8 + i * 2;
+			LightField.Moving(BeamOwner(), id + 16, from + way * max(Far[i] - 8, Far[i] * 0.5), glow, lit, bright);
+			if (i == 0) LightField.Moving(BeamOwner(), id + 17, from + way * min(Far[i] * 0.3, 160), glow, lit, bright * 0.7);
+		}
+
+		for (int i = 0; i < (Front == PRISM ? 3 : 1); i++)
+		{
+			if (Soft[i]) continue;
+			Soft[i] = RSPhasorGlow(Actor.Spawn("RSPhasorGlow", from));
+			if (Soft[i]) { Soft[i].Gun = self; Soft[i].Which = i; }
+		}
+
+		if (!Hummer)
+		{
+			Hummer = who;
+			who.A_StartSound("phasor/hum", HumChannel(), CHANF_LOOPING, 0.7, ATTN_NORM, 0.85 + 0.35 * strong);
+		}
+		if (who.player == players[consoleplayer]) Level.VRHapticHold(off, 0.2 + 0.5 * strong, 60 + 120 * strong);
+		Held++;
+		LastOn = Level.maptime;
+		return true;
+	}
+
+	// On a flat screen the hand is a place under the eye: the gun goes to the right and down. In a headset it is where the hand is.
+	override Vector3, Vector3 ModifyBobLayer3D(Vector3 Translation, Vector3 Rotation, int layer, double ticfrac)
+	{
+		if (Owner && Owner.player && !Owner.player.mo.OverrideAttackPosDir) Translation += (Off() ? 11 : -11, -15, 0);
+		return Translation, Rotation;
+	}
+
+	void Quiet()
+	{
+		if (Hummer) { Hummer.A_StopSound(20); Hummer.A_StopSound(21); Hummer = null; }
+	}
+
+	// Put away, dropped, out of cells, its owner dead: whatever ended it, the hum ends with it.
+	override void DoEffect()
+	{
+		Super.DoEffect();
+		if (Hummer && (Level.maptime - LastOn > 1 || Owner != Hummer)) Quiet();
+		if (Owner && Owner.player && (Owner.player.ReadyWeapon == self || Off()) && Has("phasor_lamp", Owner.player)) Shine(Owner.player.mo);
+	}
+
+	// where a shot at this angle and pitch goes from the hand. (AttackDir gives a script an angle and a pitch in x and y, not a direction)
+	static Vector3 HandWay(PlayerPawn mo, bool left, double yaw, double tilt)
+	{
+		Vector3 d = left ? mo.OffhandDir(mo, yaw, tilt) : mo.AttackDir(mo, yaw, tilt);
+		return (cos(d.y) * cos(d.x), cos(d.y) * sin(d.x), -sin(d.y));
+	}
+
+	// the lamp on its side: the engine light's flashlight. Picture only
+	void Shine(PlayerPawn mo)
+	{
+		Vector3 at = (mo.pos.xy, mo.player.viewz), way = (cos(mo.pitch) * cos(mo.angle), cos(mo.pitch) * sin(mo.angle), -sin(mo.pitch));
+		if (mo.OverrideAttackPosDir)
+		{
+			at = Off() ? mo.OffhandPos : mo.AttackPos;
+			way = HandWay(mo, Off(), mo.angle, mo.pitch);
+		}
+		LightField.Beam(BeamOwner(), BeamId(), at + way * 12, way, "ff f0 d8", 900, 0.9, 7, 19, mo.vel);
+	}
+	override void DetachFromOwner() { Quiet(); Super.DetachFromOwner(); }
+	override void OwnerDied() { Quiet(); Super.OwnerDied(); }
+	override void OnDestroy() { Quiet(); Super.OnDestroy(); }
+}
+
+// The soft glow of one beam: only a picture. It is placed after its player has moved, so that both glide alike from tic to tic.
+class RSPhasorGlow : Actor
+{
+	RSPhasor Gun;
+	int Which;					// 0 the middle beam, 1 and 2 the prism's left and right
+	bool placed;
+	Vector3 before;				// where the player was a tic earlier
+
+	Default
+	{
+		+NOINTERACTION +NOBLOCKMAP +NOGRAVITY +NOTONAUTOMAP +INTERPOLATEANGLES
+		Radius 1; Height 1;
+		RenderRadius 128;
+		RenderStyle "Add";
+	}
+	States
+	{
+	Spawn:
+		PHG0 A -1 Bright;
+		Stop;
+	Shapes:
+		PHG0 A 0; PHG1 A 0; PHG2 A 0;
+		Stop;
+	}
+
+	override void Tick()
+	{
+		if (!Gun || !Gun.Owner || !Gun.Owner.player || !Gun.Owner.player.mo || Level.maptime - Gun.LastOn > 1 || (Which && Gun.Front != RSPhasor.PRISM)) { Destroy(); return; }
+		let p = Gun.Owner.player;
+		let mo = p.mo;
+		bool left = Gun.Off();
+		double turn = (Which == 2 ? -1 : Which) * RSPhasor.SPREAD, reached = Gun.Far[Which];
+		double mouth = 34.4 + 3 * Gun.Step + (Gun.Front == RSPhasor.FOCUS ? 12.7 : Gun.Front == RSPhasor.PRISM ? 5.2 : 0);		// (make.py)
+		Vector3 went = mo.pos - mo.prev, start, end;
+		if (mo.OverrideAttackPosDir)
+		{
+			// In a netgame the hand is told where the player stood before this tic. Alone it is where the last picture had it, some way between his last two places.
+			Vector3 lag = multiplayer || !placed ? (0, 0, 0) : (mo.prev - before) * 0.25;
+			Vector3 hand = (left ? mo.OffhandPos : mo.AttackPos) + went + lag;
+			let metre = CVar.FindCVar("vr_vunits_per_meter");
+			double cm = (metre ? metre.GetFloat() : 34) / 100;
+			start = hand + RSPhasor.HandWay(mo, left, mo.angle, mo.pitch) * (mouth - 1.2) * cm + RSPhasor.HandWay(mo, left, mo.angle, mo.pitch + 90) * 4.7 * cm / Level.pixelstretch;
+			end = hand + RSPhasor.HandWay(mo, left, mo.angle + turn, mo.pitch) * reached;
+		}
+		else
+		{
+			// under the eye, where a flat screen shows the gun (ModifyBobLayer3D, and the Offset in MODELDEF)
+			Vector3 eye = (mo.pos.xy, p.viewz + went.z), way = (cos(mo.pitch) * cos(mo.angle), cos(mo.pitch) * sin(mo.angle), -sin(mo.pitch));
+			Vector3 right = (sin(mo.angle), -cos(mo.angle), 0), up = (sin(mo.pitch) * cos(mo.angle), sin(mo.pitch) * sin(mo.angle), cos(mo.pitch));
+			start = eye + way * (mouth + 28.8) + right * (left ? -11 : 11) - up * 15.3 / Level.pixelstretch;
+			end = eye + (cos(mo.pitch) * cos(mo.angle + turn), cos(mo.pitch) * sin(mo.angle + turn), -sin(mo.pitch)) * reached;
+		}
+		before = mo.prev;
+		Vector3 along = end - start;
+		double far = along.Length();
+		// a flat player's gun is somewhere else for the others, in his figure's hand: there the gun's own layer draws the glow as well (phasor_beam.fp)
+		bInvisible = far < 1 || reached < 2 || (!mo.OverrideAttackPosDir && multiplayer && p != players[consoleplayer]);
+		SetOrigin(start, true);
+		if (far >= 1)
+		{
+			angle = atan2(along.y, along.x);
+			pitch = -atan2(along.z, along.xy.Length());
+		}
+		static const Name look[] = { 'PHG0', 'PHG1', 'PHG2' };
+		Sprite = GetSpriteIndex(look[Gun.Front]);
+		Frame = clamp(Gun.Step, 1, RSPhasor.STEPS) - 1;
+		Alpha = clamp(far, 1, 4095) / 8192.;			// the shader is told by it how long the beam is
+		if (!placed || went.Length() > 64) ClearInterpolation();
+		placed = true;
+	}
+}
+
+class RSPhasorPuff : Actor
+{
+	Default
+	{
+		+NOBLOCKMAP +NOGRAVITY +PUFFONACTORS +NOEXTREMEDEATH
+		Decal "PlasmaScorchLower1";
+		VSpeed 0;
+	}
+	States
+	{
+	Spawn:
+	Crash:
+	XDeath:
+	Melee:
+		TNT1 A 2;
+		Stop;
+	}
+}
+
+// A Phasor beside every plasma gun and BFG of the map (or what a weapon set put in their place), and one to start with if that is on.
+class RSPhasorPlacer : EventHandler
+{
+	override void WorldLoaded(WorldEvent e)
+	{
+		if (e.IsSaveGame || e.IsReopen) return;
+		Array<Actor> at;
+		let it = ThinkerIterator.Create("Actor");
+		Actor a;
+		while (a = Actor(it.Next()))
+		{
+			if (a is "RSPhasor" || (a is "Inventory" && Inventory(a).Owner)) continue;
+			Name was = Actor.GetReplacee(a.GetClassName()).GetClassName();
+			if (was == 'PlasmaRifle' || was == 'BFG9000' || a is "PlasmaRifle" || a is "BFG9000") at.Push(a);
+		}
+		for (int i = 0; i < at.Size(); i++)
+		{
+			let p = Actor.Spawn("RSPhasor", at[i].Vec3Offset(24, 0, 0));
+			if (p && !p.TestMobjLocation()) p.SetOrigin(at[i].pos, false);
+		}
+	}
+
+	override void PlayerSpawned(PlayerEvent e)
+	{
+		let mo = players[e.PlayerNumber].mo;
+		if (!mo || !phasor_start || mo.FindInventory("RSPhasor")) return;
+		mo.GiveInventory("RSPhasor", 1);
+		mo.GiveInventory("Cell", 60);
+	}
+}

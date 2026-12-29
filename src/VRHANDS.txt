@@ -1,0 +1,3 @@
+// Where an avatar's hand closes round the grip, one line for a finger at rest and one for a pulled trigger.
+hand "phasor_hand.obj" 0 R -11.6318 -2.0944 -4.6943 -4.6271 -4.0374 -2.4152 -4.3017 -4.7669 -5.0617 -4.7284 -5.2492 -7.3065 -5.2441 -3.9361 -9.1809
+hand "phasor_hand_pull.obj" 0 R -11.6321 -2.0949 -4.6945 -4.6271 -4.0368 -2.4153 -4.3016 -4.7664 -5.0617 -4.7282 -5.2489 -7.3064 -5.2441 -3.9359 -9.1810

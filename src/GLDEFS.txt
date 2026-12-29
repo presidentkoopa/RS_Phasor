@@ -1,0 +1,84 @@
+// Written by the Forge. What the Phasor is made of; what glows is as bright in the dark.
+material texture "models/phasor/body.png"
+{
+	normal "models/phasor/body_n.png"
+	specular "models/phasor/body_s.png"
+	texture f2rough "models/phasor/body_r.png"
+	texture f2metal "models/phasor/body_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/phasor/stages.png"
+{
+	normal "models/phasor/stages_n.png"
+	specular "models/phasor/stages_s.png"
+	texture f2rough "models/phasor/stages_r.png"
+	texture f2metal "models/phasor/stages_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/phasor/heads.png"
+{
+	normal "models/phasor/heads_n.png"
+	specular "models/phasor/heads_s.png"
+	texture f2rough "models/phasor/heads_r.png"
+	texture f2metal "models/phasor/heads_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/phasor/extras.png"
+{
+	normal "models/phasor/extras_n.png"
+	specular "models/phasor/extras_s.png"
+	texture f2rough "models/phasor/extras_r.png"
+	texture f2metal "models/phasor/extras_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/phasor/glow_1.png"
+{
+	brightmap "models/phasor/bright.png"
+}
+
+material texture "models/phasor/glow_2.png"
+{
+	brightmap "models/phasor/bright.png"
+}
+
+material texture "models/phasor/glow_3.png"
+{
+	brightmap "models/phasor/bright.png"
+}
+
+material texture "models/phasor/glow_4.png"
+{
+	brightmap "models/phasor/bright.png"
+}
+
+material texture "models/phasor/glow_5.png"
+{
+	brightmap "models/phasor/bright.png"
+}
+
+material texture "models/phasor/glow_6.png"
+{
+	brightmap "models/phasor/bright.png"
+}
+
+material texture "models/phasor/glow_7.png"
+{
+	brightmap "models/phasor/bright.png"
+}
+
+material texture "models/phasor/glow_white.png"
+{
+	brightmap "models/phasor/bright.png"
+}

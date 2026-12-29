@@ -1,0 +1,3 @@
+// The forge's guns are made to the size of the avatar's hand; without this the engine draws a gun with a hand row at 0.72.
+// The engine knows one size for the whole game, not one a gun: it reaches every pack that has hand rows (VRHANDS) of its own.
+size 1.0
