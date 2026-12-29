@@ -127,10 +127,8 @@ What the drawing costs on an RTX 3080 Ti, both eyes: about half a millisecond, t
 
 | In this repo | |
 |---|---|
-| `src/` | The pack: scripts, shaders, models |
+| `src/` | The pack: scripts, shaders, models, sounds |
 | `make.py` | Builds the pk3: `python make.py` |
-
-One file is in the download and not in `src/`: the hum (see Credits). Without it the beam is silent while it is on.
 
 <p align="center"><img src="design/readme_art/mods/phasor_divider.png" alt=""></p>
 
@@ -156,6 +154,6 @@ With a pretend headset and on a flat screen: all seven strengths in both eyes, l
 
 - **The idea** is the Phasor of Unreal4Ever, the Unreal Tournament mod. Nothing of that mod is in here.
 - **The beam's math** comes from UZDXREMA. The beam shader is GPL 3.0 or later, as its own file says.
-- **The sounds** come from RS_LaserGun. The hum is a stand-in there and here: it was cut from a Klingon disruptor, which is not ours.
+- **The sounds** come from RS_LaserGun. The hum was cut from a Klingon disruptor, which is not ours.
 - **The gun** was made in the Forge.
 - **The monsters on this page** are id Software's, recolored for the RSQ mods. Doom II is not in here. You bring your own.

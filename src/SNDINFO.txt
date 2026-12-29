@@ -1,4 +1,4 @@
-// From RS_LaserGun. The hum is a stand-in, cut from a Klingon disruptor. It is not in the source repo.
+// From RS_LaserGun. The hum was cut from a Klingon disruptor.
 phasor/on     "sounds/PLCHRG.ogg"
 phasor/hum    "sounds/LNCLOOP.ogg"
 phasor/off    "sounds/PLCOUT.ogg"
