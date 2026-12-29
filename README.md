@@ -1,159 +1,114 @@
-<p align="center"><img src="design/readme_art/mods/phasor_title.webp" alt="RS Phasor: a marine burns seven monsters with seven beams, red to violet" width="100%"></p>
+<p align="center">
+<img src="docs/page/name_phasor.png" alt="RS Phasor" width="100%">
+</p>
 
-# RS Phasor
+<h3 align="center">A beam weapon for RS Engine, in VR or on a flat screen</h3>
 
-**It does not fire shots. It is on.** Hold the trigger and a solid beam of light stands in the air, exactly where your hand points. It hums, it lights the room, it flares where it lands, and whatever stands in it burns.
+<p align="center">Hold the trigger and the beam is on. Seven strengths, red to violet.</p>
 
-**Then you find another one.** Its lens ring goes on the front of yours. The gun gets longer, its mouth gets wider, and the beam changes color: red, orange, yellow, green, cyan, blue, violet. Seven Phasors make one very big Phasor.
+<p align="center"><a href="#ingame"><b>In the game</b></a> &middot; <a href="#mouths"><b>Lens and prism</b></a> &middot; <a href="#how"><b>How to use it</b></a> &middot; <a href="#works"><b>What works</b></a></p>
 
-**[Download RS Phasor](https://github.com/presidentkoopa/RS_Phasor/releases).** It needs [RS Engine](https://github.com/presidentkoopa/RS_Engine) and your own `doom2.wad`. It will not run on GZDoom or QuestZDoom.
+<p align="center">
+<img src="docs/page/open_phasor.webp" alt="The Phasor in seven strengths, one after the other: red, orange, yellow, green, cyan, blue, violet. Its front grows a lens ring each time" width="100%">
+</p>
 
-Plays on RS Engine, in VR or on a flat screen. Not worn in a real headset yet.
+<br>
 
-<p align="center"><img src="design/readme_art/mods/phasor_divider.png" alt=""></p>
+<a name="ingame"></a>
+<p align="center"><img src="docs/page/h_ingame.png" alt="In the game" height="62"></p>
 
-<a name="contents"></a><img src="design/readme_art/heads/phasor/contents.gif" alt="Contents" height="44">
+<p align="center">
+<img src="docs/page/ig_ph_violet.jpg" alt="In the game: a wide violet beam burns a pink monster and colors the floor" width="100%">
+</p>
 
-1. [Overview](#overview)
-2. [Seven strengths](#seven-strengths)
-3. [How to play](#how-to-play)
-4. [Keys](#keys)
-5. [Options](#options)
-6. [Works with](#works-with)
-7. [How it is made](#how-it-is-made)
-8. [Limits](#limits)
-9. [Tested](#tested)
-10. [Credits](#credits)
+<p align="center">
+<img src="docs/page/ig_ph_red.jpg" alt="In the game: strength one, a thin red beam" width="49.4%">
+<img src="docs/page/ig_ph_prism.jpg" alt="In the game: the prism splits the beam in three" width="49.4%">
+</p>
 
-<p align="center"><img src="design/readme_art/mods/phasor_divider.png" alt=""></p>
+<p align="center">
+<img src="docs/page/ig_ph_green.jpg" alt="In the game: two players, one with a green beam across the room, one with the prism" width="100%">
+</p>
 
-# The deep dive
+<p align="center">
+<img src="docs/page/ig_ph_two.jpg" alt="In the game: another player burns a monster with a cyan beam" width="49.4%">
+<img src="docs/page/ig_ph_hands.jpg" alt="In the game: both hands on the gun, a cyan beam" width="49.4%">
+</p>
 
-<p align="center"><img src="design/readme_art/mods/phasor_divider.png" alt=""></p>
+<br>
 
-<a name="overview"></a><img src="design/readme_art/heads/phasor/overview.gif" alt="Overview" height="44">
+<a name="mouths"></a>
+<p align="center"><img src="docs/page/h_mouths.png" alt="Lens and prism" height="62"></p>
 
-One gun, in slot 6. It replaces nothing, so it goes beside any weapon set.
+<p align="center">
+<img src="docs/page/ph_lens.jpg" alt="The Phasor with the focus lens: a narrow steel tip, cyan crystal, a cell below" width="100%">
+</p>
 
-- **A beam that stays on.** It follows your hand at the headset's own speed, not at Doom's 35 steps a second.
-- **Seven strengths, seven shapes.** Lamps on both sides of the gun and a dial on its back show how strong it is.
-- **Three mouths.** Open, the Focus Lens for one thin fierce beam, or the Prism for three at once.
-- **It lights the room** in its own color, where it lands and along the way.
-- **You feel it.** The controller hums with the beam, harder with every strength.
-- **Either hand.**
+<p align="center">
+<img src="docs/page/ph_prism.jpg" alt="The Phasor with the prism, blue" width="49.4%">
+<img src="docs/page/ph_back.jpg" alt="The Phasor from behind: seven violet lamps on its side" width="49.4%">
+</p>
 
-<p align="center"><img src="design/readme_art/mods/phasor_divider.png" alt=""></p>
+<br>
 
-<a name="seven-strengths"></a><img src="design/readme_art/heads/phasor/seven-strengths.gif" alt="Seven strengths" height="44">
+<a name="how"></a>
+<p align="center"><img src="docs/page/h_howit.png" alt="How to use it" height="62"></p>
 
-Every Phasor you pick up adds its own strength to yours, up to seven. Damage a second, with the beam on the target:
+- **Fire:** the beam is on for as long as you hold it. Draw it across them.
+- **Alt fire:** open, focus lens, prism, and round again.
+- **Stronger:** pick up another one. They lie beside every plasma gun and BFG on the map. Up to seven.
+- **Focus lens:** one thin beam, half as much damage again, a third more cells.
+- **Prism:** three beams, each a little under half as strong.
+- **Slot 6.** It replaces no gun, so it goes beside any weapon set.
+- **Options:** start with one or not, the twin cell, the lamp.
 
-| Strength | Beam | Open | Focus Lens | Prism, all three on it |
+<br>
+
+<a name="works"></a>
+<p align="center"><img src="docs/page/h_works.png" alt="What works" height="62"></p>
+
+<table align="center">
+<tr><td><b>RS Phasor</b></td><td>Plays on RS Engine, in VR and on a flat screen</td></tr>
+</table>
+
+<details>
+<summary><b>Damage</b></summary>
+<br>
+
+Damage a second, with the beam on the target. Doom’s plasma rifle does about 260.
+
+| Strength | Beam | Open | Focus lens | Prism, all three on it |
 |---|---|---|---|---|
-| 1 | <img src="design/readme_art/mods/phasor_beam_1.png" alt="red" width="150"> | 105 | 152 | 140 |
-| 2 | <img src="design/readme_art/mods/phasor_beam_2.png" alt="orange" width="150"> | 152 | 222 | 175 |
-| 3 | <img src="design/readme_art/mods/phasor_beam_3.png" alt="yellow" width="150"> | 210 | 315 | 280 |
-| 4 | <img src="design/readme_art/mods/phasor_beam_4.png" alt="green" width="150"> | 257 | 385 | 315 |
-| 5 | <img src="design/readme_art/mods/phasor_beam_5.png" alt="cyan" width="150"> | 315 | 467 | 420 |
-| 6 | <img src="design/readme_art/mods/phasor_beam_6.png" alt="blue" width="150"> | 362 | 537 | 455 |
-| 7 | <img src="design/readme_art/mods/phasor_beam_7.png" alt="violet" width="150"> | 420 | 630 | 560 |
+| 1 | red | 105 | 152 | 140 |
+| 2 | orange | 152 | 222 | 175 |
+| 3 | yellow | 210 | 315 | 280 |
+| 4 | green | 257 | 385 | 315 |
+| 5 | cyan | 315 | 467 | 420 |
+| 6 | blue | 362 | 537 | 455 |
+| 7 | violet | 420 | 630 | 560 |
 
-For comparison, Doom's plasma rifle does about 260 a second.
+</details>
 
-<p align="center"><img src="design/readme_art/mods/phasor_divider.png" alt=""></p>
+<details>
+<summary><b>What it needs</b></summary>
+<br>
 
-<a name="how-to-play"></a><img src="design/readme_art/heads/phasor/how-to-play.gif" alt="How to play" height="44">
+- [RS Engine](https://github.com/presidentkoopa/RS_Engine) and your own Doom 2. It does not run on GZDoom or QuestZDoom.
+- The OpenGL renderer, which is how RS Engine comes.
+- Build the pack: `python make.py`. Everything it is made of is in `src/`.
+- [The manual](docs/MANUAL.md): keys, options, how the beam is drawn, limits.
 
-1. Start your weapon set, then load `RS_Phasor_0.8.pk3` after it.
-2. You begin with a red one and 60 cells. That can be turned off.
-3. One more lies beside every plasma gun and every BFG on the map.
-4. Hold the trigger and draw the beam across them. It burns whatever it touches, twelve times a second.
-5. Changing the mouth is free. Lens for one big thing, Prism for a crowd.
+</details>
 
-**What goes on it**
-
-| | What it does |
-|---|---|
-| **Focus Lens** | Half as much damage again in a thin, bright beam. A third more cells |
-| **Prism** | Three beams, 9 degrees apart, each a little under half as strong |
-| **Twin Cell** | Burns half the cells. On from the start |
-| **Lamp** | A flashlight on its right side. On from the start |
-
-It burns about 4 cells a second with the Twin Cell and 9 without. A plasma rifle burns 12.
-
-<p align="center"><img src="design/readme_art/mods/phasor_divider.png" alt=""></p>
-
-<a name="keys"></a><img src="design/readme_art/heads/phasor/keys.gif" alt="Keys" height="44">
-
-| Press | What happens |
-|---|---|
-| Fire | The beam is on for as long as you hold it |
-| Alt fire | Open, Focus Lens, Prism, and round again |
-
-<p align="center"><img src="design/readme_art/mods/phasor_divider.png" alt=""></p>
-
-<a name="options"></a><img src="design/readme_art/heads/phasor/options.gif" alt="Options" height="44">
-
-In the Options menu:
-
-| Row | As it comes | |
-|---|---|---|
-| Start With a Phasor | Yes | The host decides for everybody |
-| Phasor: Twin Cell | On | The host decides for everybody |
-| Phasor: Lamp | On | Each player's own |
-
-<p align="center"><img src="design/readme_art/mods/phasor_divider.png" alt=""></p>
-
-<a name="works-with"></a><img src="design/readme_art/heads/phasor/works-with.gif" alt="Works with" height="44">
-
-- **Weapon sets.** It replaces no gun. It looks for the plasma guns and BFGs of the map, or whatever your set puts in their place, and lies down beside them.
-- **Two players.** A headset and a flat screen in one game: each sees the other's gun and beam.
-- **RS Engine's bodies.** Your avatar's hand closes round the grip, with a finger on the trigger.
-- **Two hands.** The pack says where a second hand goes, under the barrel in front of the cell, for a mod that lets both hands hold one gun. Without such a mod it changes nothing.
-
-<p align="center"><img src="design/readme_art/mods/phasor_divider.png" alt=""></p>
-
-<a name="how-it-is-made"></a><img src="design/readme_art/heads/phasor/how-it-is-made.gif" alt="How it is made" height="44">
-
-**The beam is light in the air, not a stretched picture.** For every pixel, a shader works out how much glowing air your eye looks through. So it is round from every side, right in both eyes, and a bright dot when you look straight down it.
-
-It has two parts. The solid middle is a layer of the gun, so it moves exactly with your hand. The soft glow round it is a thing in the world, drawn after monsters and mirrors, so it hides nothing.
-
-**The damage is ordinary Doom.** The beam you see is only a picture. The burning is done in the game's own steps, so two machines cannot drift apart over it.
-
-**The gun** is a crystal rod in a coiled flash tube, as in the first laser ever built. The shape is ours.
-
-What the drawing costs on an RTX 3080 Ti, both eyes: about half a millisecond, the Prism about 0.6.
-
-| In this repo | |
-|---|---|
-| `src/` | The pack: scripts, shaders, models, sounds |
-| `make.py` | Builds the pk3: `python make.py` |
-
-<p align="center"><img src="design/readme_art/mods/phasor_divider.png" alt=""></p>
-
-<a name="limits"></a><img src="design/readme_art/heads/phasor/limits.gif" alt="Limits" height="44">
-
-- It needs the OpenGL renderer, which is how RS Engine comes. The beam is not made for Vulkan or GLES.
-- A mirror, glass or smoke right behind the solid middle is hidden by it.
-- The glow trails the hand a little when you swing it.
-- The gun's hand-size setting reaches the whole game, so it can change how big another pack's gun looks, if that pack also has its own hand positions.
-- Saved games keep your strength. A new game starts at red.
-
-<p align="center"><img src="design/readme_art/mods/phasor_divider.png" alt=""></p>
-
-<a name="tested"></a><img src="design/readme_art/heads/phasor/tested.gif" alt="Tested" height="44">
-
-With a pretend headset and on a flat screen: all seven strengths in both eyes, lens and Prism, a mirror, monsters and fireballs in the beam, the damage, picking up from one to seven, running dry, and the left hand. Two players in one game stayed in step. It loads with plain Doom II and with a full VR weapon set.
-
-**Not proven yet:** a real headset, a Quest, two players over a real network, how it sounds and feels in a whole game. If you wear it, [tell us how it went](https://github.com/presidentkoopa/RS_Phasor/issues).
-
-<p align="center"><img src="design/readme_art/mods/phasor_divider.png" alt=""></p>
-
-<a name="credits"></a><img src="design/readme_art/heads/phasor/credits.gif" alt="Credits" height="44">
+<details>
+<summary><b>Credits</b></summary>
+<br>
 
 - **The idea** is the Phasor of Unreal4Ever, the Unreal Tournament mod. Nothing of that mod is in here.
-- **The beam's math** comes from UZDXREMA. The beam shader is GPL 3.0 or later, as its own file says.
+- **The beam’s math** comes from UZDXREMA. The beam shader is GPL 3.0 or later, as its own file says.
 - **The sounds** come from RS_LaserGun. The hum was cut from a Klingon disruptor, which is not ours.
-- **The gun** was made in the Forge.
-- **The monsters on this page** are id Software's, recolored for the RSQ mods. Doom II is not in here. You bring your own.
+- **The gun** was made in the forge.
+- **Doom** and the monsters in the pictures are id Software’s.
+- Directed by PresidentKoopa. Modelled and coded by Claude.
+
+</details>
