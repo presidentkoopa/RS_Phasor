@@ -8,7 +8,7 @@
 
 **[Download RS Phasor](https://github.com/presidentkoopa/RS_Phasor/releases).** It needs [RS Engine](https://github.com/presidentkoopa/RS_Engine) and your own `doom2.wad`. It will not run on GZDoom or QuestZDoom.
 
-Plays on RS Engine, in VR or on a flat screen. Not worn in a real headset yet.
+Plays on RS Engine, in VR or on a flat screen.
 
 <p align="center"><img src="../design/readme_art/mods/phasor_divider.png" alt=""></p>
 
@@ -145,8 +145,6 @@ What the drawing costs on an RTX 3080 Ti, both eyes: about half a millisecond, t
 <a name="tested"></a><img src="../design/readme_art/heads/phasor/tested.gif" alt="Tested" height="44">
 
 With a pretend headset and on a flat screen: all seven strengths in both eyes, lens and Prism, a mirror, monsters and fireballs in the beam, the damage, picking up from one to seven, running dry, and the left hand. Two players in one game stayed in step. It loads with plain Doom II and with a full VR weapon set.
-
-**Not proven yet:** a real headset, a Quest, two players over a real network, how it sounds and feels in a whole game. If you wear it, [tell us how it went](https://github.com/presidentkoopa/RS_Phasor/issues).
 
 <p align="center"><img src="../design/readme_art/mods/phasor_divider.png" alt=""></p>
 
